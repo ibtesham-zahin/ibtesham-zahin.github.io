@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ibtesham Zahin | HR Professional Portfolio</title>
+
+    <meta name="description"
+          content="Professional portfolio of Ibtesham Zahin, BBA student in Human Resource Management and aspiring HR professional.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+          rel="stylesheet">
+
+    <style>
+
+        /* ==============================
+           COLOR PALETTE
+        ============================== */
+
+        :root {
+            --burgundy: #6B1E2D;
+            --deep-burgundy: #42131C;
+            --beige: #F1E3C6;
+            --light-beige: #FAF5E9;
+            --gold: #B08D57;
+            --white: #FFFFFF;
+        }
+
+
+        /* ==============================
+           GENERAL
+        ============================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "DM Sans", sans-serif;
+            background: var(--burgundy);
+            color: var(--deep-burgundy);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: min(1100px, 90%);
+            margin: auto;
+        }
+
+
+        /* ==============================
+           NAVIGATION
+        ============================== */
+
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+
+            background: rgba(66, 19, 28, 0.96);
+            backdrop-filter: blur(10px);
+        }
+
+        .nav-container {
+            width: min(1150px, 92%);
+            margin: auto;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            padding: 20px 0;
+        }
+
+        .logo {
+            color: var(--beige);
+            font-family: "Playfair Display", serif;
+            font-size: 1.4rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 24px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--beige);
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+
+        /* ==============================
+           HERO / HOME
+        ============================== */
+
+        #home {
+            min-height: 100vh;
+
+            display: flex;
+            align-items: center;
+
+            background: var(--burgundy);
+            color: var(--beige);
+
+            padding-top: 100px;
+        }
+
+        .hero {
+            max-width: 800px;
+        }
+
+        .hero-small {
+            color: var(--gold);
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 {
+            font-family: "Playfair Display", serif;
+            font-size: clamp(3rem, 8vw, 6rem);
+            line-height: 1.05;
+            margin-bottom: 20px;
+        }
+
+        .hero h2 {
+            font-size: clamp(1.2rem, 3vw, 1.8rem);
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #ead9b8;
+            margin-bottom: 35px;
+            font-size: 1.05rem;
+        }
+
+        .buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 13px 25px;
+
+            border: 1px solid var(--beige);
+
+            background: var(--beige);
+            color: var(--deep-burgundy);
+
+            font-weight: 700;
+            border-radius: 5px;
+
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: transparent;
+            color: var(--beige);
+            transform: translateY(-3px);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--beige);
+        }
+
+        .btn-outline:hover {
+            background: var(--beige);
+            color: var(--deep-burgundy);
+        }
+
+
+        /* ==============================
+           GENERAL SECTIONS
+        ============================== */
+
+        section {
+            padding: 100px 0;
+        }
+
+        .beige-section {
+            background: var(--beige);
+        }
+
+        .burgundy-section {
+            background: var(--burgundy);
+            color: var(--beige);
+        }
+
+        .section-title {
+            font-family: "Playfair Display", serif;
+            font-size: clamp(2.2rem, 5vw, 3.5rem);
+            color: var(--deep-burgundy);
+            margin-bottom: 15px;
+        }
+
+        .burgundy-section .section-title {
+            color: var(--beige);
+        }
+
+        .section-line {
+            width: 60px;
+            height: 4px;
+            background: var(--gold);
+            margin-bottom: 35px;
+        }
+
+        .section-intro {
+            max-width: 700px;
+            margin-bottom: 40px;
+        }
+
+
+        /* ==============================
+           ABOUT
+        ============================== */
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-text p {
+            margin-bottom: 18px;
+        }
+
+        .about-card {
+            background: var(--light-beige);
+            padding: 35px;
+            border-left: 5px solid var(--burgundy);
+        }
+
+        .about-card h3 {
+            margin-bottom: 15px;
+        }
+
+
+        /* ==============================
+           EDUCATION
+        ============================== */
+
+        .education-card {
+            background: var(--light-beige);
+            padding: 35px;
+
+            border-top: 5px solid var(--burgundy);
+
+            box-shadow: 0 10px 30px rgba(66, 19, 28, 0.08);
+        }
+
+        .education-card h3 {
+            font-family: "Playfair Display", serif;
+            font-size: 1.7rem;
+            margin-bottom: 8px;
+        }
+
+        .education-card .date {
+            color: var(--burgundy);
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+
+        /* ==============================
+           SKILLS
+        ============================== */
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .skill-card {
+            background: var(--light-beige);
+            padding: 30px;
+
+            border: 1px solid rgba(107, 30, 45, 0.15);
+
+            transition: 0.3s;
+        }
+
+        .skill-card:hover {
+            transform: translateY(-7px);
+            border-color: var(--burgundy);
+        }
+
+        .skill-card h3 {
+            color: var(--burgundy);
+            margin-bottom: 15px;
+        }
+
+        .skill-card ul {
+            list-style: none;
+        }
+
+        .skill-card li {
+            margin-bottom: 8px;
+        }
+
+        .skill-card li::before {
+            content: "•";
+            color: var(--gold);
+            font-weight: bold;
+            margin-right: 8px;
+        }
+
+
+        /* ==============================
+           PROJECTS
+        ============================== */
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .project-card {
+            background: var(--light-beige);
+            padding: 35px;
+
+            border-left: 5px solid var(--gold);
+
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .project-card h3 {
+            color: var(--burgundy);
+            margin-bottom: 10px;
+        }
+
+        .project-tools {
+            color: var(--gold);
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+
+        /* ==============================
+           CERTIFICATIONS
+        ============================== */
+
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .cert-card {
+            background: var(--beige);
+            border: 1px solid rgba(241, 227, 198, 0.3);
+            padding: 30px;
+        }
+
+        .cert-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .cert-card p {
+            color: #ead9b8;
+        }
+
+
+        /* ==============================
+           LEADERSHIP
+        ============================== */
+
+        .leadership-card {
+            background: var(--light-beige);
+            color: var(--deep-burgundy);
+
+            padding: 35px;
+            margin-bottom: 20px;
+
+            border-left: 5px solid var(--gold);
+        }
+
+        .leadership-card h3 {
+            color: var(--burgundy);
+            margin-bottom: 8px;
+        }
+
+
+        /* ==============================
+           CV
+        ============================== */
+
+        .cv-box {
+            background: var(--light-beige);
+            padding: 50px;
+            text-align: center;
+
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .cv-box h3 {
+            font-family: "Playfair Display", serif;
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+
+        /* ==============================
+           CONTACT
+        ============================== */
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .contact-card {
+            background: var(--light-beige);
+            color: var(--deep-burgundy);
+
+            padding: 30px;
+            text-align: center;
+
+            transition: 0.3s;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .contact-card h3 {
+            color: var(--burgundy);
+            margin-bottom: 10px;
+        }
+
+
+        /* ==============================
+           FOOTER
+        ============================== */
+
+        footer {
+            background: var(--deep-burgundy);
+            color: var(--beige);
+
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+
+        /* ==============================
+           RESPONSIVE DESIGN
+        ============================== */
+
+        @media (max-width: 850px) {
+
+            .nav-links {
+                gap: 12px;
+                flex-wrap: wrap;
+                justify-content: flex-end;
+            }
+
+            .about-grid,
+            .skills-grid,
+            .projects-grid,
+            .cert-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+
+        @media (max-width: 600px) {
+
+            .nav-container {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .nav-links {
+                justify-content: center;
+                gap: 10px;
+            }
+
+            .nav-links a {
+                font-size: 0.75rem;
+            }
+
+            #home {
+                padding-top: 150px;
+            }
+
+            section {
+                padding: 75px 0;
+            }
+
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .buttons {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .btn {
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+    <!-- ==========================
+         NAVIGATION
+    =========================== -->
+
+    <nav>
+        <div class="nav-container">
+
+            <a href="#home" class="logo">
+                IBTESHAM ZAHIN
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#leadership">Leadership</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+
+    <!-- ==========================
+         HOME
+    =========================== -->
+
+    <section id="home">
+
+        <div class="container">
+
+            <div class="hero">
+
+                <div class="hero-small">
+                    Human Resource Management
+                </div>
+
+                <h1>
+                    Ibtesham Zahin
+                </h1>
+
+                <h2>
+                    Aspiring HR Professional & HR Analytics Enthusiast
+                </h2>
+
+                <p>
+                    BBA student in Human Resource Management with an interest
+                    in people management, data-driven HR and continuous
+                    professional development.
+                </p>
+
+                <div class="buttons">
+
+                    <a href="#projects" class="btn">
+                        View My Projects
+                    </a>
+
+                    <a href="#cv" class="btn btn-outline">
+                        View My CV
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================
+         ABOUT
+    =========================== -->
+
+    <section id="about" class="beige-section">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                About Me
+            </h2>
+
+            <div class="section-line"></div>
+
+            <div class="about-grid">
+
+                <div class="about-text">
+
+                    <p>
+                        I am a BBA student specializing in Human Resource
+                        Management at the University of Chittagong.
+                    </p>
+
+                    <p>
+                        I am developing my knowledge in human resource
+                        management while building practical skills in
+                        data analysis and HR technology.
+                    </p>
+
+                    <p>
+                        My long-term goal is to build a professional career
+                        in HR and contribute to organizations through
+                        effective people management and data-driven
+                        decision-making.
+                    </p>
+
+                </div>
+
+                <div class="about-card">
+
+                    <h3>
+                        Career Focus
+                    </h3>
+
+                    <p>
+                        Human Resource Management
+                    </p>
+
+                    <p>
+                        HR Analytics
+                    </p>
+
+                    <p>
+                        Recruitment & Talent Management
+                    </p>
+
+                    <p>
+                        Data-Driven HR
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================
+         EDUCATION
+    =========================== -->
+
+    <section id="education" class="burgundy-section">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Education
+            </h2>
+
+            <div class="section-line"></div>
+
+            <div class="education-card">
+
+                <h3>
+                    Bachelor of Business Administration
+                </h3>
+
+                <div class="date">
+                    Human Resource Management
+                </div>
+
+                <p>
+                    University of Chittagong
+                </p>
+
+                <p>
+                    Currently pursuing a BBA with a specialization in
+                    Human Resource Management.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================
+         SKILLS
+    =========================== -->
+
+    <section id="skills" class="beige-section">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Skills
+            </h2>
+
+            <div class="section-line"></div>
+
+            <div class="skills-grid">
+
+
+                <div class="skill-card">
+
+                    <h3>
+                        HR Skills
+                    </h3>
+
+                    <ul>
+                        <li>Recruitment & Selection</li>
+                        <li>Job Analysis</li>
+                        <li>Training & Development</li>
+                        <li>Performance Management</li>
+                        <li>HR Planning</li>
+                        <li>Employee Relations</li>
+                    </ul>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <h3>
+                        HR Analytics
+                    </h3>
+
+                    <ul>
+                        <li>Microsoft Excel</li>
+                        <li>HR Metrics</li>
+                        <li>Data Visualization</li>
+                        <li>Power BI</li>
+                        <li>SQL</li>
+                        <li>HRIS</li>
+                    </ul>
+
+                </div>
+
+
+                <div class="skill-card">
+
+                    <h3>
+                        Professional Skills
+                    </h3>
+
+                    <ul>
+                        <li>Communication</li>
+                        <li>Leadership</li>
+                        <li>Presentation</li>
+                        <li>Teamwork</li>
+                        <li>Problem Solving</li>
+                        <li>Organization</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================
+         PROJECTS
+    =========================== -->
+
+    <section id="projects" class="burgundy-section">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Projects
+            </h2>
+
+            <div class="section-line"></div>
+
+            <p class="section-intro">
+                Selected academic and professional projects demonstrating
+                my developing HR and analytical capabilities.
+            </p>
+
+            <div class="projects-grid">
+
+
+                <div class="project-card">
+
+                    <h3>
+                        Employee Attendance Dashboard
+                    </h3>
+
+                    <div class="project-tools">
+                        Excel
+                    </div>
+
+                    <p>
+                        An HR analytics project designed to analyze
+                        employee attendance, absenteeism and leave patterns.
+                    </p>
+
+                </div>
+
+
+                <div class="project-card">
+
+                    <h3>
+                        Employee Turnover Analysis
+                    </h3>
+
+                    <div class="project-tools">
+                        Excel / Power BI
+                    </div>
+
+                    <p>
+                        An analytical project exploring employee turnover
+                        patterns and potential HR insights.
+                    </p>
+
+                </div>
+
+
+                <div class="project-card">
+
+                    <h3>
+                        Recruitment Analytics Dashboard
+                    </h3>
+
+                    <div class="project-tools">
+                        Excel / Power BI
+                    </div>
+
+                    <p>
+                        A recruitment-focused dashboard designed to
+                        visualize hiring data and recruitment metrics.
+                    </p>
+
+                </div>
+
+
+                <div class="project-card">
+
+                    <h3>
+                        Job Analysis & Job Description
+                    </h3>
+
+                    <div class="project-tools">
+                        Human Resource Management
+                    </div>
+
+                    <p>
+                        An HR project focused on analyzing a job and
+                        developing a structured job description.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================
+         CERTIFICATIONS
+    =========================== -->
+
+    <section id="certifications" class="beige-section">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Certifications
+            </h2>
+
+            <div class="section-line"></div>
+
+            <div class="cert-grid">
+
+
+                <div class="cert-card">
+
+                    <h3>
+                        HR Certification
+                    </h3>
+
+                    <p>
+                        Certification details will be added here.
+                    </p>
+
+                </div>
+
+
+                <div class="cert-card">
+
+                    <h3>
+                        Excel / Data Analytics Certification
+                    </h3>
+
+                    <p>
+                        Certification details will be added here.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================
+         LEADERSHIP
+    =========================== -->
+
+    <section id="leadership" class="burgundy-section">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Leadership
+            </h2>
+
+            <div class="section-line"></div>
+
+            <div class="leadership-card">
+
+                <h3>
+                    University & Organizational Activities
+                </h3>
+
+                <p>
+                    Leadership positions, organizational involvement,
+                    event management and extracurricular activities
+                    will be documented here.
+                </p>
+
+            </div>
+
+
+            <div class="leadership-card">
+
+                <h3>
+                    Leadership & Teamwork
+                </h3>
+
+                <p>
+                    Experiences demonstrating communication, teamwork,
+                    responsibility, coordination and leadership.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================
+         CV
+    =========================== -->
+
+    <section id="cv" class="beige-section">
+
+        <div class="container">
+
+            <div class="cv-box">
+
+                <h2 class="section-title">
+                    Curriculum Vitae
+                </h2>
+
+                <div class="section-line"></div>
+
+                <h3>
+                    My Professional CV
+                </h3>
+
+                <p>
+                    My CV will provide a concise overview of my education,
+                    skills, projects, certifications, leadership experience
+                    and professional development.
+                </p>
+
+                <br>
+
+                <!--
+                    Later we will replace "#" with your CV PDF link.
+                -->
+
+                <a href="#" class="btn">
+                    Download CV
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================
+         CONTACT
+    =========================== -->
+
+    <section id="contact" class="burgundy-section">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Contact
+            </h2>
+
+            <div class="section-line"></div>
+
+            <p class="section-intro">
+                I am open to professional networking, learning
+                opportunities and future collaborations.
+            </p>
+
+            <div class="contact-grid">
+
+
+                <a href="mailto:your-email@example.com"
+                   class="contact-card">
+
+                    <h3>
+                        Email
+                    </h3>
+
+                    <p>
+                        your-email@example.com
+                    </p>
+
+                </a>
+
+
+                <a href="#"
+                   class="contact-card">
+
+                    <h3>
+                        LinkedIn
+                    </h3>
+
+                    <p>
+                        LinkedIn Profile
+                    </p>
+
+                </a>
+
+
+                <a href="https://github.com/Ibtesham-Zahin"
+                   target="_blank"
+                   class="contact-card">
+
+                    <h3>
+                        GitHub
+                    </h3>
+
+                    <p>
+                        Ibtesham-Zahin
+                    </p>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================
+         FOOTER
+    =========================== -->
+
+    <footer>
+
+        <p>
+            © 2026 Ibtesham Zahin. All rights reserved.
+        </p>
+
+        <p>
+            HRM • HR Analytics • Professional Development
+        </p>
+
+    </footer>
+
+
+</body>
+</html>
