@@ -17,23 +17,22 @@
 
     <style>
 
-        /* ==============================
+        /* =========================================
            COLOR PALETTE
-        ============================== */
+        ========================================= */
 
         :root {
             --burgundy: #6B1E2D;
             --deep-burgundy: #42131C;
             --beige: #F1E3C6;
             --light-beige: #FAF5E9;
-            --gold: #B08D57;
             --white: #FFFFFF;
         }
 
 
-        /* ==============================
+        /* =========================================
            GENERAL
-        ============================== */
+        ========================================= */
 
         * {
             margin: 0;
@@ -60,9 +59,9 @@
         }
 
 
-        /* ==============================
+        /* =========================================
            NAVIGATION
-        ============================== */
+        ========================================= */
 
         nav {
             position: fixed;
@@ -71,7 +70,7 @@
             width: 100%;
             z-index: 1000;
 
-            background: rgba(66, 19, 28, 0.96);
+            background: rgba(66, 19, 28, 0.97);
             backdrop-filter: blur(10px);
         }
 
@@ -96,7 +95,7 @@
 
         .nav-links {
             display: flex;
-            gap: 24px;
+            gap: 22px;
             list-style: none;
         }
 
@@ -107,13 +106,13 @@
         }
 
         .nav-links a:hover {
-            color: var(--gold);
+            color: var(--white);
         }
 
 
-        /* ==============================
-           HERO / HOME
-        ============================== */
+        /* =========================================
+           HOME
+        ========================================= */
 
         #home {
             min-height: 100vh;
@@ -132,7 +131,7 @@
         }
 
         .hero-small {
-            color: var(--gold);
+            color: var(--beige);
             font-weight: 600;
             letter-spacing: 2px;
             text-transform: uppercase;
@@ -144,17 +143,19 @@
             font-size: clamp(3rem, 8vw, 6rem);
             line-height: 1.05;
             margin-bottom: 20px;
+            color: var(--beige);
         }
 
         .hero h2 {
             font-size: clamp(1.2rem, 3vw, 1.8rem);
             font-weight: 500;
             margin-bottom: 20px;
+            color: var(--beige);
         }
 
         .hero p {
             max-width: 650px;
-            color: #ead9b8;
+            color: var(--beige);
             margin-bottom: 35px;
             font-size: 1.05rem;
         }
@@ -197,9 +198,9 @@
         }
 
 
-        /* ==============================
+        /* =========================================
            GENERAL SECTIONS
-        ============================== */
+        ========================================= */
 
         section {
             padding: 100px 0;
@@ -207,6 +208,7 @@
 
         .beige-section {
             background: var(--beige);
+            color: var(--deep-burgundy);
         }
 
         .burgundy-section {
@@ -228,19 +230,28 @@
         .section-line {
             width: 60px;
             height: 4px;
-            background: var(--gold);
+            background: var(--deep-burgundy);
             margin-bottom: 35px;
+        }
+
+        .burgundy-section .section-line {
+            background: var(--beige);
         }
 
         .section-intro {
             max-width: 700px;
             margin-bottom: 40px;
+            color: var(--deep-burgundy);
+        }
+
+        .burgundy-section .section-intro {
+            color: var(--beige);
         }
 
 
-        /* ==============================
+        /* =========================================
            ABOUT
-        ============================== */
+        ========================================= */
 
         .about-grid {
             display: grid;
@@ -251,48 +262,64 @@
 
         .about-text p {
             margin-bottom: 18px;
+            color: var(--deep-burgundy);
         }
 
         .about-card {
             background: var(--light-beige);
+            color: var(--deep-burgundy);
+
             padding: 35px;
-            border-left: 5px solid var(--burgundy);
+            border-left: 5px solid var(--deep-burgundy);
         }
 
         .about-card h3 {
             margin-bottom: 15px;
+            color: var(--deep-burgundy);
+        }
+
+        .about-card p {
+            color: var(--deep-burgundy);
+            margin-bottom: 8px;
         }
 
 
-        /* ==============================
+        /* =========================================
            EDUCATION
-        ============================== */
+        ========================================= */
 
         .education-card {
             background: var(--light-beige);
+            color: var(--deep-burgundy);
+
             padding: 35px;
 
-            border-top: 5px solid var(--burgundy);
+            border-top: 5px solid var(--deep-burgundy);
 
-            box-shadow: 0 10px 30px rgba(66, 19, 28, 0.08);
+            box-shadow: 0 10px 30px rgba(66, 19, 28, 0.15);
         }
 
         .education-card h3 {
             font-family: "Playfair Display", serif;
             font-size: 1.7rem;
             margin-bottom: 8px;
+            color: var(--deep-burgundy);
         }
 
         .education-card .date {
-            color: var(--burgundy);
+            color: var(--deep-burgundy);
             font-weight: 700;
             margin-bottom: 15px;
         }
 
+        .education-card p {
+            color: var(--deep-burgundy);
+        }
 
-        /* ==============================
+
+        /* =========================================
            SKILLS
-        ============================== */
+        ========================================= */
 
         .skills-grid {
             display: grid;
@@ -302,20 +329,22 @@
 
         .skill-card {
             background: var(--light-beige);
+            color: var(--deep-burgundy);
+
             padding: 30px;
 
-            border: 1px solid rgba(107, 30, 45, 0.15);
+            border: 1px solid rgba(66, 19, 28, 0.2);
 
             transition: 0.3s;
         }
 
         .skill-card:hover {
             transform: translateY(-7px);
-            border-color: var(--burgundy);
+            border-color: var(--deep-burgundy);
         }
 
         .skill-card h3 {
-            color: var(--burgundy);
+            color: var(--deep-burgundy);
             margin-bottom: 15px;
         }
 
@@ -324,20 +353,21 @@
         }
 
         .skill-card li {
+            color: var(--deep-burgundy);
             margin-bottom: 8px;
         }
 
         .skill-card li::before {
             content: "•";
-            color: var(--gold);
+            color: var(--deep-burgundy);
             font-weight: bold;
             margin-right: 8px;
         }
 
 
-        /* ==============================
+        /* =========================================
            PROJECTS
-        ============================== */
+        ========================================= */
 
         .projects-grid {
             display: grid;
@@ -347,9 +377,11 @@
 
         .project-card {
             background: var(--light-beige);
+            color: var(--deep-burgundy);
+
             padding: 35px;
 
-            border-left: 5px solid var(--gold);
+            border-left: 5px solid var(--deep-burgundy);
 
             transition: 0.3s;
         }
@@ -359,20 +391,24 @@
         }
 
         .project-card h3 {
-            color: var(--burgundy);
+            color: var(--deep-burgundy);
             margin-bottom: 10px;
         }
 
         .project-tools {
-            color: var(--gold);
+            color: var(--deep-burgundy);
             font-weight: 700;
             margin-bottom: 15px;
         }
 
+        .project-card p {
+            color: var(--deep-burgundy);
+        }
 
-        /* ==============================
+
+        /* =========================================
            CERTIFICATIONS
-        ============================== */
+        ========================================= */
 
         .cert-grid {
             display: grid;
@@ -381,23 +417,32 @@
         }
 
         .cert-card {
-            background: var(--beige);
-            border: 1px solid rgba(241, 227, 198, 0.3);
+            background: var(--light-beige);
+            color: var(--deep-burgundy);
+
+            border: 1px solid rgba(66, 19, 28, 0.2);
             padding: 30px;
+
+            transition: 0.3s;
+        }
+
+        .cert-card:hover {
+            transform: translateY(-5px);
         }
 
         .cert-card h3 {
+            color: var(--deep-burgundy);
             margin-bottom: 10px;
         }
 
         .cert-card p {
-            color: #ead9b8;
+            color: var(--deep-burgundy);
         }
 
 
-        /* ==============================
+        /* =========================================
            LEADERSHIP
-        ============================== */
+        ========================================= */
 
         .leadership-card {
             background: var(--light-beige);
@@ -406,21 +451,27 @@
             padding: 35px;
             margin-bottom: 20px;
 
-            border-left: 5px solid var(--gold);
+            border-left: 5px solid var(--deep-burgundy);
         }
 
         .leadership-card h3 {
-            color: var(--burgundy);
+            color: var(--deep-burgundy);
             margin-bottom: 8px;
         }
 
+        .leadership-card p {
+            color: var(--deep-burgundy);
+        }
 
-        /* ==============================
+
+        /* =========================================
            CV
-        ============================== */
+        ========================================= */
 
         .cv-box {
             background: var(--light-beige);
+            color: var(--deep-burgundy);
+
             padding: 50px;
             text-align: center;
 
@@ -428,16 +479,25 @@
             margin: auto;
         }
 
+        .cv-box h2 {
+            color: var(--deep-burgundy);
+        }
+
         .cv-box h3 {
             font-family: "Playfair Display", serif;
             font-size: 2rem;
             margin-bottom: 15px;
+            color: var(--deep-burgundy);
+        }
+
+        .cv-box p {
+            color: var(--deep-burgundy);
         }
 
 
-        /* ==============================
+        /* =========================================
            CONTACT
-        ============================== */
+        ========================================= */
 
         .contact-grid {
             display: grid;
@@ -460,14 +520,18 @@
         }
 
         .contact-card h3 {
-            color: var(--burgundy);
+            color: var(--deep-burgundy);
             margin-bottom: 10px;
         }
 
+        .contact-card p {
+            color: var(--deep-burgundy);
+        }
 
-        /* ==============================
+
+        /* =========================================
            FOOTER
-        ============================== */
+        ========================================= */
 
         footer {
             background: var(--deep-burgundy);
@@ -477,10 +541,15 @@
             padding: 30px 15px;
         }
 
+        footer p {
+            color: var(--beige);
+            margin-bottom: 5px;
+        }
 
-        /* ==============================
+
+        /* =========================================
            RESPONSIVE DESIGN
-        ============================== */
+        ========================================= */
 
         @media (max-width: 850px) {
 
@@ -540,6 +609,10 @@
                 width: 100%;
                 text-align: center;
             }
+
+            .cv-box {
+                padding: 35px 25px;
+            }
         }
 
     </style>
@@ -549,11 +622,12 @@
 <body>
 
 
-    <!-- ==========================
+    <!-- =========================================
          NAVIGATION
-    =========================== -->
+    ========================================== -->
 
     <nav>
+
         <div class="nav-container">
 
             <a href="#home" class="logo">
@@ -561,24 +635,35 @@
             </a>
 
             <ul class="nav-links">
+
                 <li><a href="#home">Home</a></li>
+
                 <li><a href="#about">About</a></li>
+
                 <li><a href="#education">Education</a></li>
+
                 <li><a href="#skills">Skills</a></li>
+
                 <li><a href="#projects">Projects</a></li>
+
                 <li><a href="#certifications">Certifications</a></li>
+
                 <li><a href="#leadership">Leadership</a></li>
+
                 <li><a href="#cv">CV</a></li>
+
                 <li><a href="#contact">Contact</a></li>
+
             </ul>
 
         </div>
+
     </nav>
 
 
-    <!-- ==========================
+    <!-- =========================================
          HOME
-    =========================== -->
+    ========================================== -->
 
     <section id="home">
 
@@ -623,9 +708,9 @@
     </section>
 
 
-    <!-- ==========================
+    <!-- =========================================
          ABOUT
-    =========================== -->
+    ========================================== -->
 
     <section id="about" class="beige-section">
 
@@ -661,6 +746,7 @@
 
                 </div>
 
+
                 <div class="about-card">
 
                     <h3>
@@ -692,9 +778,9 @@
     </section>
 
 
-    <!-- ==========================
+    <!-- =========================================
          EDUCATION
-    =========================== -->
+    ========================================== -->
 
     <section id="education" class="burgundy-section">
 
@@ -732,9 +818,9 @@
     </section>
 
 
-    <!-- ==========================
+    <!-- =========================================
          SKILLS
-    =========================== -->
+    ========================================== -->
 
     <section id="skills" class="beige-section">
 
@@ -756,12 +842,19 @@
                     </h3>
 
                     <ul>
+
                         <li>Recruitment & Selection</li>
+
                         <li>Job Analysis</li>
+
                         <li>Training & Development</li>
+
                         <li>Performance Management</li>
+
                         <li>HR Planning</li>
+
                         <li>Employee Relations</li>
+
                     </ul>
 
                 </div>
@@ -774,12 +867,19 @@
                     </h3>
 
                     <ul>
+
                         <li>Microsoft Excel</li>
+
                         <li>HR Metrics</li>
+
                         <li>Data Visualization</li>
+
                         <li>Power BI</li>
+
                         <li>SQL</li>
+
                         <li>HRIS</li>
+
                     </ul>
 
                 </div>
@@ -792,12 +892,19 @@
                     </h3>
 
                     <ul>
+
                         <li>Communication</li>
+
                         <li>Leadership</li>
+
                         <li>Presentation</li>
+
                         <li>Teamwork</li>
+
                         <li>Problem Solving</li>
+
                         <li>Organization</li>
+
                     </ul>
 
                 </div>
@@ -809,9 +916,9 @@
     </section>
 
 
-    <!-- ==========================
+    <!-- =========================================
          PROJECTS
-    =========================== -->
+    ========================================== -->
 
     <section id="projects" class="burgundy-section">
 
@@ -878,8 +985,8 @@
                     </div>
 
                     <p>
-                        A recruitment-focused dashboard designed to
-                        visualize hiring data and recruitment metrics.
+                        A recruitment-focused dashboard designed to visualize
+                        hiring data and recruitment metrics.
                     </p>
 
                 </div>
@@ -896,8 +1003,8 @@
                     </div>
 
                     <p>
-                        An HR project focused on analyzing a job and
-                        developing a structured job description.
+                        An HR project focused on analyzing a job and developing
+                        a structured job description.
                     </p>
 
                 </div>
@@ -909,9 +1016,9 @@
     </section>
 
 
-    <!-- ==========================
+    <!-- =========================================
          CERTIFICATIONS
-    =========================== -->
+    ========================================== -->
 
     <section id="certifications" class="beige-section">
 
@@ -958,9 +1065,9 @@
     </section>
 
 
-    <!-- ==========================
+    <!-- =========================================
          LEADERSHIP
-    =========================== -->
+    ========================================== -->
 
     <section id="leadership" class="burgundy-section">
 
@@ -1005,9 +1112,9 @@
     </section>
 
 
-    <!-- ==========================
+    <!-- =========================================
          CV
-    =========================== -->
+    ========================================== -->
 
     <section id="cv" class="beige-section">
 
@@ -1033,10 +1140,6 @@
 
                 <br>
 
-                <!--
-                    Later we will replace "#" with your CV PDF link.
-                -->
-
                 <a href="#" class="btn">
                     Download CV
                 </a>
@@ -1048,9 +1151,9 @@
     </section>
 
 
-    <!-- ==========================
+    <!-- =========================================
          CONTACT
-    =========================== -->
+    ========================================== -->
 
     <section id="contact" class="burgundy-section">
 
@@ -1119,9 +1222,9 @@
     </section>
 
 
-    <!-- ==========================
+    <!-- =========================================
          FOOTER
-    =========================== -->
+    ========================================== -->
 
     <footer>
 
